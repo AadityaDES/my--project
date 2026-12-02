@@ -12,7 +12,7 @@ test("My First Test Case - TC001", async ({ page }) => {
     await page.goto("https://www.facebook.com/"); // Default timeout: 30 seconds
 
     // Verify the page title
-    await expect(page).toHaveTitle("Facebook"); // Default assertion timeout: 5 seconds
+    await expect(page).toHaveTitle("Facebook – log in or sign up"); // Default assertion timeout: 5 seconds
 
 });
 
