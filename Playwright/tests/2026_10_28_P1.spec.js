@@ -6,20 +6,15 @@ import { test, expect } from "@playwright/test";
 
 test("Home Page Test", async ({ page }) => {
 
-    // Navigate to the OrangeHRM login page
     await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 
-    // Get the current page title
-    let pageTitle = await page.title();
+    let pageTitle = await page.title();           // Get the current page title
 
-    // Print the page title
-    console.log("Page Title:", pageTitle);
+    console.log("Page Title:", pageTitle);        // Print the page title
 
-    // Verify the actual page title
-    await expect(page).toHaveTitle(pageTitle);
+    await expect(page).toHaveTitle(pageTitle);    // Verify the actual page title
 
-    // Static wait for 5 seconds
-    await page.waitForTimeout(5000);
+    await page.waitForTimeout(5000);              // Static wait for 5 seconds
 
 });
 
