@@ -9,7 +9,10 @@ import { test, expect } from "@playwright/test";
 test("My First Test Case - TC001", async ({ page }) => {
 
     // Navigate to Facebook
-    await page.goto("https://www.facebook.com/"); // Default timeout: 30 seconds
+    
+    await page.goto("https://www.facebook.com/", { waitUntil: 'domcontentloaded', timeout: 60000 });
+
+    // Default timeout: 30 seconds
 
     // Verify the page title
     await expect(page).toHaveTitle("Facebook – log in or sign up"); // Default assertion timeout: 5 seconds
