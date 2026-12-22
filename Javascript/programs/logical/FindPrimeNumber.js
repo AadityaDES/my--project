@@ -1,4 +1,6 @@
-let num = 11;
+//The No. which is divide by 1 or its own number is called Prime No.
+
+let num = 10;
 let count = 0;
 
 for (let i = 2; i < num; i++) {

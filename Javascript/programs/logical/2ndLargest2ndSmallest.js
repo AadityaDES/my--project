@@ -1,24 +1,33 @@
 
 let a = [10, 25, 5, 40, 30];
-let largest = a[0];
-let secondLargest = a[0];
 
-// Find largest number
-for (let i = 0; i < a.length; i++) {
-    if (a[i] > largest) {
-        largest = a[i];
-    }
-}
+let largest = Math.max(...a);
+console.log(largest); // Output: 99
 
-// Find second largest number
-for (let i = 0; i < a.length; i++) {
-    if (a[i] > secondLargest && a[i] != largest) {
-        secondLargest = a[i];
-    }
-}
+let smallest = Math.min(...a);
+console.log(smallest); // Output: 2
 
-console.log("Largest number:", largest);
-console.log("Second largest number:", secondLargest);
+
+
+// let largest = a[0];
+// let secondLargest = a[0];
+
+// // Find largest number
+// for (let i = 0; i < a.length; i++) {
+//     if (a[i] > largest) {
+//         largest = a[i];
+//     }
+// }
+
+// // Find second largest number
+// for (let i = 0; i < a.length; i++) {
+//     if (a[i] > secondLargest && a[i] != largest) {
+//         secondLargest = a[i];
+//     }
+// }
+
+// console.log("Largest number:", largest);
+// console.log("Second largest number:", secondLargest);
 
 
 // let a = [10, 25, 5, 40, 30];

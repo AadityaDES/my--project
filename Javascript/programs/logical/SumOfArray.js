@@ -2,7 +2,7 @@
 let ar = [10, 20, 30, 40, 50];
 let sum = 0;
 
-for (let i = 0; i < ar.length; i++) {
+for (let i = 0; i <ar.length; i++) {
     sum = sum + ar[i];
 }
 console.log("Sum:", sum);
