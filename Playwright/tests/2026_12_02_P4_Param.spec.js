@@ -9,12 +9,12 @@ for (const data of loginData) {
     test(`Login Test - ${data.username}`, async ({ page }) => {
 
         // Navigate to OrangeHRM login page
-        await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+        await page.goto("/web/index.php/auth/login");
 
         // Enter username and password from JSON data
         await page.getByPlaceholder("username").fill(data.username);
         await page.getByPlaceholder("Password").fill(data.password);
-
+https://opensource-demo.orangehrmlive.com
         // Click on Login button
         await page.getByRole("button", { name: "Login" }).click();
 

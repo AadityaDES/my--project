@@ -12,7 +12,7 @@ console.log("--------------------")
  
 //By using inbuilt method
  
-let b = "Aaditya";
+let b ="Aaditya";
  
 let c = b.split('').reverse().join('');
  

@@ -15,7 +15,6 @@ HTML DOM STRUCTURE EXAMPLE:
     </body>
 </html>
 
-
 ============================================================
 DOM CONCEPTS
 ============================================================
@@ -42,7 +41,6 @@ DOM CONCEPTS
    The <a> tag is used to create a hyperlink.
    The href attribute specifies its destination.
 
-
 ============================================================
 XPATH
 ============================================================
@@ -59,7 +57,6 @@ Types of XPath:
 2. Relative XPath:
    Locates elements using tags, attributes, text, or relationships.
    It is generally more flexible than absolute XPath.
-
 
 ============================================================
 XPATH BY ATTRIBUTE
@@ -86,9 +83,7 @@ Explanation of //input[@name='username']:
 PLAYWRIGHT CODE
 ============================================================
 */
-
-import { test, expect } from "@playwright/test";
-
+import {test , expect } from "@playwright/test";
 // ============================================================
 // TEST CASE 1 - XPATH BY ATTRIBUTE - ORANGEHRM
 // ============================================================
