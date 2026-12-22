@@ -3,13 +3,24 @@
 	//***
 	//**
 	//*
+let row = 5;
+let star = 5;
 
-    for (let i = 5; i >= 1; i--) {
+for (let i = 1; i <= row; i++) {
     let str = "";
-
-    for (let j = 1; j <= i; j++) {
+    for (let j = 1; j <= star; j++) {
         str = str + "*";
     }
-
     console.log(str);
+    star--;
 }
+
+//     for (let i = 5; i >= 1; i--) {
+//     let str = "";
+
+//     for (let j = 1; j <= i; j++) {
+//         str = str + "*";
+//     }
+
+//     console.log(str);
+// }
