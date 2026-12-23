@@ -1,10 +1,13 @@
-import {test,expect} from "@playwright/test";
-test("My test case",async ({page})=>{
+import {test, expect} from "@playwright/test";
 
-await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
-let pagetitle=await page.title();
-console.log(pagetitle);
-await expect(page).toHaveTitle(pagetitle);
+test("Handle Iframe", async ({page})=>{
+    
+await page.goto("https://demo.automationtesting.in/Frames.html")
 
-await page.waitForTimeout(5000);
-})
+let frame =page.frameLocator("#singleframe");
+
+await frame.locator('//input[@type="text"]').fill("Hi");
+
+await expect(frame.locator('//input[@type="text")').toHaveValue("Hi")
+
+}

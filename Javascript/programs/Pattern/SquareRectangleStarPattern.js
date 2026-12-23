@@ -17,14 +17,6 @@ for (let i = 1; i <= row; i++) {
 
 
 
-
-
-
-
-
-
-
-
 // for (let i = 1; i <= 3; i++) {
 //     let str = "";
 

@@ -3,8 +3,8 @@
 	// * * *
 	//* * * *
 let row = 4;
-let star = 1;
 let space = 3;
+let star = 1;
 
 for (let i = 1; i <= row; i++) {
     let str = "";

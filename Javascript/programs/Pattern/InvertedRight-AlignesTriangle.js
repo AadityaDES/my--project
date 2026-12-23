@@ -4,8 +4,8 @@
 //       *	
 
 let row = 4;
-let star = 4;
 let space = 0;
+let star = 4;
 
 for (let i = 1; i <= row; i++) {
     let str = "";
@@ -19,6 +19,21 @@ for (let i = 1; i <= row; i++) {
     star--;
     space++;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 // for (let i = 4; i >= 1; i--) {
 //     let str = "";

@@ -1,7 +1,5 @@
 // What is an IFRAME?
-
 // iframe stands for Inline Frame.
-
 // An iframe is an HTML element that allows us to display
 // one webpage inside another webpage.
 
@@ -14,19 +12,25 @@
 
 import { test, expect } from "@playwright/test";
 
+// test.use({
+//   headless: false, // Browser screen par dikhane ke liye false rakhein
+//   launchOptions: {
+//     slowMo: 1500, // Har step 1.5 second ruk kar chalega
+//   },
+// });
+
 test("Handle Iframe", async ({ page }) => {
 
-    // Open the application
-    await page.goto("https://demo.automationtesting.in/Frames.html");
+    await page.goto("https://demo.automationtesting.in/Frames.html"); 
 
-    // Locate the iframe using frameLocator()
-    const frame = page.frameLocator("#singleframe");
+    const frame = page.frameLocator("#singleframe");   // Locate the iframe using frameLocator()
 
-    // Locate the text box inside the iframe and enter text
-    await frame.locator('//input[@type="text"]').fill("Automation");
+    // await page.waitForTimeout(3000); 
+    await frame.locator('//input[@type="text"]').fill("Automation");     // Locate the text box inside the iframe and enter text
+     //await page.waitForTimeout(3000);
 
     // Verify the entered text
-    await expect(frame.locator('//input[@type="text"]'))
+    await expect(frame.locator('//input[@type="text"]'))  // Verify the entered text
         .toHaveValue("Automation");
 
 });
